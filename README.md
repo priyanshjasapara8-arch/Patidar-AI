@@ -1,2 +1,2 @@
-# Patidar-AI
-https://github.com/તમારું-username/Patidar-AI
+# PLP CRM
+https://github.com/તમારું-username/PLP CRM
